@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Pontos dos Funcionários - Admin</title>
+    <link rel="stylesheet" href="./css/ponto_admin.css" />
+    <link
+      rel="shortcut icon"
+      href="01_LOGIN/img/favicon-ksm.png"
+      type="image/x-icon"
+    />
+  </head>
+
+  <body>
+    <header class="topo">
+      <h2>Pontos dos Funcionários</h2>
+      <div class="acoes-topo">
+        <div class="btn">
+          <button id="btnPdf">📄 Baixar Ponto</button>
+          <button id="btnAdd">➕ Adicionar Ponto</button>
+          <button id="btnAddLocal">📍Locais</button>
+        </div>
+      </div>
+    </header>
+
+    <section class="filtros">
+      <input type="text" id="filtroNome" placeholder="Funcionário" />
+      <input type="text" id="filtroEmpresa" placeholder="Empresa" />
+      <input type="date" id="filtroData" />
+      <input type="month" id="filtroMes" />
+      <button id="btnfiltro" onclick="aplicarFiltros()">Filtrar</button>
+    </section>
+
+    <section class="tabela">
+      <table>
+        <thead>
+          <tr>
+            <th id="name">Nome</th>
+            <th>Data</th>
+            <th>Entrada</th>
+            <th>Saída</th>
+            <th>Horas</th>
+            <th>Extra</th>
+            <th>Local</th>
+          </tr>
+        </thead>
+        <tbody id="listaPontos"></tbody>
+      </table>
+    </section>
+    <div class="paginacao">
+      <button id="btnPrev">⬅ Anterior</button>
+      <span id="infoPagina"></span>
+      <button id="btnNext">Próxima ➡</button>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script type="module" src="./js/ponto_admin.js"></script>
+  </body>
+</html>

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Gerenciar Locais</title>
+    <link rel="stylesheet" href="../09_LOCAIS/css/locais.css" />
+    <link
+      rel="shortcut icon"
+      href="01_LOGIN/img/favicon-ksm.png"
+      type="image/x-icon"
+    />
+  </head>
+  <body>
+    <h2>📍 Locais Cadastrados</h2>
+
+    <ul id="listaLocais"></ul>
+
+    <hr />
+
+    <h3>➕ Adicionar Local</h3>
+
+    <input id="nome" placeholder="Nome do local" />
+    <input id="latitude" placeholder="Latitude" />
+    <input id="longitude" placeholder="Longitude" />
+    <input id="raio" placeholder="Raio (m)" />
+
+    <br /><br />
+
+    <button id="btnSalvar">Salvar</button>
+    <button onclick="history.back()">Voltar</button>
+
+    <script type="module" src="./js/locais.js"></script>
+  </body>
+</html>

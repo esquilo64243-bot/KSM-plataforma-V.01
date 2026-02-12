@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home - KSM</title>
+    <link rel="stylesheet" href="./css/home.css" />
+    <link
+      rel="shortcut icon"
+      href="01_LOGIN/img/favicon-ksm.png"
+      type="image/x-icon"
+    />
+  </head>
+
+  <body>
+    <!-- TOPO -->
+    <header class="topbar">
+      <div class="menu">&#9776;</div>
+
+      <div class="user">
+        <span id="nomeUsuario"></span>
+        <div class="avatar"></div>
+      </div>
+    </header>
+
+    <!-- CONTEÚDO -->
+    <main class="container">
+      <div class="card">
+        <img src="./img/Logo-KSM.png" alt="Logo KSM" class="logo" />
+
+        <button class="btn" onclick="abrirPonto()">PONTO</button>
+      </div>
+    </main>
+
+    <!-- SCRIPT -->
+    <script>
+      /* ===============================
+         NAVEGAÇÃO
+      =============================== */
+      function abrirPonto() {
+        window.location.href = "../03_PONTO/ponto.html";
+      }
+    </script>
+
+    <script type="module" src="./js/home.js"></script>
+  </body>
+</html>

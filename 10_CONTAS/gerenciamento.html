@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>KSM | Gerenciamento</title>
+    <link rel="stylesheet" href="./css/gerenciamento.css" />
+    <link
+      rel="shortcut icon"
+      href="01_LOGIN/img/favicon-ksm.png"
+      type="image/x-icon"
+    />
+  </head>
+
+  <body>
+    <main class="container">
+      <div class="card">
+        <h2>Funcionários Cadastrados</h2>
+
+        <!-- FILTRO -->
+        <div class="filtros">
+          <input id="filtroNome" placeholder="Filtrar por nome" />
+          <input id="filtroCargo" placeholder="Filtrar por cargo" />
+          <input id="filtroNivel" placeholder="Filtrar por nível" />
+        </div>
+
+        <!-- CABEÇALHO -->
+        <div class="cabecalho">
+          <span>Nome</span>
+          <span>CPF</span>
+          <span>Nascimento</span>
+          <span>Cargo</span>
+          <span>Nível</span>
+        </div>
+
+        <!-- LISTA -->
+        <div id="listaUsuarios"></div>
+      </div>
+    </main>
+
+    <script type="module" src="./js/gerenciamento.js"></script>
+  </body>
+</html>

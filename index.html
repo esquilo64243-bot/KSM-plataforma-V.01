@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KSM - Login</title>
+
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link
+      rel="shortcut icon"
+      href="./img/favicon-ksm.png"
+      type="image/x-icon"
+    />
+  </head>
+
+  <body>
+    <div class="login-container">
+      <div class="logo-top">
+        <h1>KSM</h1>
+        <span>Consultoria e treinamento</span>
+      </div>
+
+      <form class="form-login">
+        <h2>Bem Vindo!</h2>
+
+        <p class="info">
+          Para darmos início a sua plataforma digite seu CPF e senha de usuário,
+          caso tenha esquecido entre em contato pelo WhatsApp: 0000-0000
+        </p>
+
+        <input type="text" id="cpf" placeholder="Digite seu CPF" required />
+        <input
+          type="password"
+          id="senha"
+          placeholder="Digite sua senha"
+          required
+          maxlength="8"
+        />
+
+        <button id="btnLogin">Entrar</button>
+        <p id="msgErro"></p>
+      </form>
+    </div>
+    <script type="module" src="./js/firebase.js"></script>
+    <script type="module" src="./js/login.js"></script>
+  </body>
+</html>

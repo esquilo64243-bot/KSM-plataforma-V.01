@@ -1,0 +1,107 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Helvetica, Arial, sans-serif;
+}
+
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(90deg, #0fa3a3, #6edc6e);
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 400px;
+  margin: 100px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.container h2 {
+  margin: 10px;
+  font-size: 14px;
+}
+
+.container p {
+  margin: 10px;
+  font-size: 12px;
+}
+
+input {
+gap: 8px;
+align-items: center;
+margin-bottom: 50px;
+}
+
+button {
+   width: 100%;
+  padding: 14px;
+  background: #7ed957;
+  border: none;
+  border-radius: 20px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+button:disabled {
+  background: #999;
+  cursor: not-allowed;
+}
+
+#mensagem {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+  }
+
+  .container {
+    width: 100%;
+    max-width: 420px;
+    margin: 0;
+    padding: 32px 24px;
+    border-radius: 20px;
+  }
+
+  .container h2 {
+    font-size: 18px;
+    line-height: 1.4;
+  }
+
+  .container p {
+    font-size: 14px;
+  }
+
+  label {
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    margin: 20px 0 30px;
+  }
+
+  input[type="checkbox"] {
+    transform: scale(1.3);
+  }
+
+  button {
+    padding: 18px;
+    font-size: 17px;
+    border-radius: 26px;
+  }
+
+  #mensagem {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,109 @@
+body {
+  font-family: Arial;
+  min-height: 100vh;
+  background: linear-gradient(90deg, #0fa3a3, #6edc6e);
+}
+
+.topo {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background: #1f7a63;
+  color: white;
+  border-radius: 3px;
+  font-size: 14px;
+}
+
+button#btnPdf,
+button#btnAdd,
+button#btnAddLocal {
+  color: white;
+  background-color: #5dc45d;
+  border: none;
+  padding: 10px;
+  font-weight: bold;
+  border-radius: 10px;
+}
+
+.filtros {
+  padding: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+input[type="date"] {
+    -webkit-appearance: none; /* Remove visual nativo no iOS/Safari */
+    appearance: none;
+    background-color: #f0f0f0; /* Cor que você usou no projeto */
+    border: none;
+    padding: 10px;
+    border-radius: 20px;
+}
+
+input[type="text"] {
+    -webkit-appearance: none; /* Remove visual nativo no iOS/Safari */
+    appearance: none;
+    background-color: #f0f0f0; /* Cor que você usou no projeto */
+    border: none;
+    padding: 10px;
+    border-radius: 20px;
+}
+
+input[type="month"] {
+    -webkit-appearance: none; /* Remove visual nativo no iOS/Safari */
+    appearance: none;
+    background-color: #f0f0f0; /* Cor que você usou no projeto */
+    border: none;
+    padding: 10px;
+    border-radius: 20px;
+}
+
+#btnfiltro {
+  width: 20%;
+  margin-left: 80px;
+  padding: 14px;
+  background: #578fd9;
+  border: none;
+  border-radius: 20px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+button:hover {
+    filter: brightness(0.85); /* Escurece em 15% */
+}
+
+table {
+  width: 100%;
+  background: white;
+  border-collapse: collapse;
+  border-radius: 8px;
+}
+
+th {
+  text-align: center;
+    vertical-align: middle; 
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+  text-align: center;
+  align-items: center;
+}
+
+td {
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* ⬅️➡️ Paginação */
+button#btnPrev,
+button#btnNext {
+  background: linear-gradient(135deg, #5dc45d);
+  color: #fff;
+  min-width: 120px;
+  padding: 5px;
+  margin: 10px;
+  border-color: none;
+  border-radius: 5px;
+}

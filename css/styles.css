@@ -1,0 +1,96 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Helvetica, Arial, sans-serif;
+}
+
+/* FUNDO */
+body {
+  min-height: 100vh;
+  background: linear-gradient(90deg, #0fa3a3, #6edc6e);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* CONTAINER */
+.login-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* LOGO */
+.logo-top {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.logo-top h1 {
+  font-size: 42px;
+  letter-spacing: 6px;
+  color: #2e6b57;
+}
+
+.logo-top span {
+  font-size: 12px;
+  color: #666;
+}
+
+/* CARD */
+.form-login {
+  background: #fff;
+  width: 200px;          
+  padding: 10px 9px;    
+  border-radius: 18px;
+  text-align: center;
+}
+
+/* TÍTULO */
+.form-login h2 {
+  margin-bottom: 8px;
+}
+
+/* TEXTO */
+.info {
+  font-size: 12px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* INPUTS */
+.form-login input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 20px;
+  background: #e0e0e0;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* BOTÃO */
+.form-login button {
+  width: 100%;
+  padding: 14px;
+  background: #7ed957;
+  border: none;
+  border-radius: 20px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.form-login button:hover {
+  background: #6ac94f;
+}
+
+/* ERRO */
+#msgErro {
+  color: red;
+  margin-top: 10px;
+  font-size: 13px;
+}

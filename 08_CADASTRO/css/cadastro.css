@@ -1,0 +1,155 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(90deg, #0097a7, #7ed957);
+}
+
+/* TOPO */
+.topbar {
+  height: 60px;
+  background: #2f6f57;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+.menu {
+  font-size: 26px;
+  cursor: pointer;
+}
+
+.user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#nomeUsuario {
+  color: #fff;
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  background-color: #fff;
+  border-radius: 50%;
+}
+
+.topbar .menu {
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.topbar .user {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* CONTAINER */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.card {
+  background: #fff;
+  width: 900px;
+  max-width: 100%;
+  border-radius: 20px;
+  padding: 30px 40px;
+}
+
+/* LOGO */
+.logo {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.logo h1 {
+  color: #2f6f57;
+}
+
+.logo p {
+  font-size: 12px;
+  color: #777;
+}
+
+/* FORM */
+form {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.col {
+  flex: 1;
+  min-width: 260px;
+}
+
+.col h3 {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 14px;
+  color: #444;
+}
+
+/* INPUTS */
+input,
+select {
+  width: 100%;
+  height: 38px;
+  margin-bottom: 12px;
+  border: none;
+  border-radius: 20px;
+  background: #f1f1f1;
+  padding: 0 15px;
+  font-size: 13px;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  background: #e9e9e9;
+}
+
+/* BOTÃO */
+.actions {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: -10px;
+}
+
+button {
+  background: #7ed957;
+  border: none;
+  padding: 10px 50px;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+  margin: 10px;
+}
+
+button:hover {
+  background: #6ac94a;
+}
+
+.step {
+  display: none;
+}
+
+.step.active {
+  display: block;
+}

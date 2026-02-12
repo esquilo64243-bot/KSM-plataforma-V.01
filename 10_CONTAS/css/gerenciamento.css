@@ -1,0 +1,126 @@
+body {
+  min-height: 100vh;
+  background: linear-gradient(90deg, #0097a7, #7ed957);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* TOPO */
+.topbar {
+  height: 60px;
+  background: #2f6f57;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.menu { cursor: pointer; }
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  background: #fff;
+  border-radius: 50%;
+}
+
+/* CONTAINER */
+.container {
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+.card {
+  background: #fff;
+  width: 1000px;
+  border-radius: 20px;
+  padding: 25px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #2f6f57;
+}
+
+/* FILTROS */
+.filtros {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.filtros input {
+  flex: 1;
+  height: 36px;
+  border-radius: 18px;
+  border: none;
+  padding: 0 15px;
+  background: #f1f1f1;
+}
+
+/* CABEÇALHO */
+.cabecalho,
+.usuario-header {
+  display: grid;
+  grid-template-columns: 2fr 1.2fr 1.2fr 1.5fr 1fr;
+  gap: 10px;
+  font-size: 13px;
+}
+
+.cabecalho {
+  font-weight: bold;
+  padding: 10px;
+  background: #eaeaea;
+  border-radius: 10px;
+}
+
+/* USUÁRIO */
+.usuario {
+  background: #f5f5f5;
+  margin-top: 8px;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.usuario-header {
+  cursor: pointer;
+}
+
+/* DETALHES */
+.detalhes {
+  display: none;
+  margin-top: 15px;
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.detalhes input {
+  width: 98%;
+  height: 34px;
+  margin-bottom: 8px;
+  border-radius: 17px;
+  border: none;
+  padding: 0 12px;
+  background: #eee;
+}
+
+/* AÇÕES */
+.acoes {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.salvar { background: #7ed957; color: #fff; }
+.cancelar { background: #999; color: #fff; }
+.excluir { background: #e74c3c; color: #fff; }
+
+.acoes button {
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}

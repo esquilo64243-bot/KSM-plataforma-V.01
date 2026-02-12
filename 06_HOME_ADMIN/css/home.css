@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Helvetica, Arial, sans-serif;
+}
+
+/* ========================= */
+/* TOPO */
+/* ========================= */
+.topbar {
+  height: 60px;
+  background-color: #2e6b57;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.menu {
+  font-size: 26px;
+  cursor: pointer;
+}
+
+.user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#nomeUsuario {
+  color: #fff;
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  background-color: #fff;
+  border-radius: 50%;
+}
+
+/* ========================= */
+/* FUNDO */
+/* ========================= */
+body {
+  min-height: 100vh;
+  background: linear-gradient(90deg, #0fa3a3, #6edc6e);
+}
+
+/* ========================= */
+/* CONTAINER CENTRAL */
+/* ========================= */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 100px;
+  height: calc(100vh - 60px);
+}
+
+/* ========================= */
+/* CARD (DESKTOP) */
+/* ========================= */
+.card {
+  background: #fff;
+  width: 400px;          /* compacto no desktop */
+  padding: 20px 18px;    /* menos espaço interno */
+  margin-top: -400px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+/* ========================= */
+/* LOGO */
+/* ========================= */
+.logo {
+  width: 120px;
+  margin-bottom: 10px;
+}
+
+/* ========================= */
+/* BOTÕES */
+/* ========================= */
+.btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #7ed957;
+  border: none;
+  border-radius: 18px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background-color 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #6ac94f;
+}
+
+/* ========================= */
+/* 📱 MOBILE */
+/* ========================= */
+@media (max-width: 768px) {
+
+  .topbar {
+    height: 55px;
+    padding: 0 15px;
+  }
+
+  .menu {
+    font-size: 24px;
+  }
+
+   #nomeUsuario {
+    font-size: 14px;
+    max-width: 120px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .container {
+    height: calc(100vh - 55px);
+    padding: 20px;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 340px;
+    padding: 30px 25px;   /* mais espaço no celular */
+    border-radius: 25px;
+  }
+
+  .logo {
+    width: 140px;
+  }
+
+  .btn {
+    padding: 18px;
+    font-size: 16px;
+    border-radius: 25px;
+  }
+}
+

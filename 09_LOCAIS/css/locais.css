@@ -1,0 +1,113 @@
+/* ===============================
+   🌍 BASE
+================================ */
+body {
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+  background: linear-gradient(90deg, #0fa3a3, #6edc6e);
+}
+
+/* ===============================
+   📍 TÍTULOS
+================================ */
+h2, h3 {
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+/* ===============================
+   📦 CONTAINER
+================================ */
+ul#listaLocais {
+  list-style: none;
+  padding: 0;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.15);
+  overflow: hidden;
+}
+
+/* ===============================
+   📄 ITEM DO LOCAL
+================================ */
+#listaLocais li {
+  padding: 15px;
+  font-size: 14px;
+}
+
+#listaLocais li b {
+  font-size: 16px;
+  color: #1f7a63;
+}
+
+#listaLocais hr {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin-top: 10px;
+}
+
+/* ===============================
+   🗑️ BOTÃO EXCLUIR
+================================ */
+#listaLocais button {
+  margin-top: 8px;
+  background-color: #e85d5d;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* ===============================
+   ➕ FORMULÁRIO
+================================ */
+input {
+  -webkit-appearance: none;
+  appearance: none;
+  background-color: #f0f0f0;
+  border: none;
+  padding: 10px;
+  border-radius: 20px;
+  margin: 5px 0;
+  width: 250px;
+  font-size: 14px;
+}
+
+/* ===============================
+   💾 BOTÕES
+================================ */
+button#btnSalvar {
+  background-color: #5dc45d;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+button:last-of-type {
+  background-color: #578fd9;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 14px;
+  margin-left: 10px;
+}
+
+/* ===============================
+   ✨ HOVER
+================================ */
+button:hover {
+  filter: brightness(0.85);
+}

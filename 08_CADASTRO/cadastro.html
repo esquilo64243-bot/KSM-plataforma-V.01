@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>KSM | Cadastro de Funcionário</title>
+    <link rel="stylesheet" href="./css/cadastro.css" />
+    <link
+      rel="shortcut icon"
+      href="01_LOGIN/img/favicon-ksm.png"
+      type="image/x-icon"
+    />
+  </head>
+
+  <body>
+    <main class="container">
+      <div class="card">
+        <div class="logo">
+          <h1>Cadastro de Funcionario</h1>
+          <p>Cadastre seu novo funcionario aqui!</p>
+        </div>
+
+        <form id="formCadastro">
+          <!-- ================= ETAPA 1 ================= -->
+          <section class="step active" data-step="1">
+            <h3>DADOS BÁSICOS</h3>
+
+            <input id="nome" placeholder="Nome do Funcionário" />
+            <input id="nomeCompleto" placeholder="Nome Completo" />
+            <input id="cpf" placeholder="CPF (somente números)" />
+            <input id="rg" placeholder="RG" />
+            <input id="nascimento" placeholder="Nascimento (DDMMAAAA)" />
+            <input id="email" type="email" placeholder="Email" />
+            <input id="celular" placeholder="Celular" />
+
+            <select id="tipo">
+              <option value="">Tipo de acesso</option>
+              <option value="funcionario">funcionário</option>
+              <option value="admin">admin</option>
+            </select>
+
+            <div class="actions">
+              <button type="button" onclick="nextStep()">Próximo →</button>
+            </div>
+          </section>
+
+          <!-- ================= ETAPA 2 ================= -->
+          <section class="step" data-step="2">
+            <h3>DADOS PESSOAIS (Opcional)</h3>
+
+            <select id="estadoCivil">
+              <option value="">Estado civil</option>
+              <option value="solteiro">Solteiro</option>
+              <option value="casado">Casado</option>
+              <option value="viuvo">Viúvo</option>
+              <option value="divorciado">Divorciado</option>
+            </select>
+
+            <input id="nomeContato" placeholder="Nome do contato" />
+            <input id="celularContato" placeholder="Celular do contato" />
+            <input id="endereco" placeholder="Endereço" />
+
+            <div class="actions">
+              <button type="button" onclick="prevStep()">← Voltar</button>
+              <button type="button" onclick="nextStep()">Próximo →</button>
+              <button type="button" onclick="skipStep()">Pular</button>
+            </div>
+          </section>
+
+          <!-- ================= ETAPA 3 ================= -->
+          <section class="step" data-step="3">
+            <h3>DADOS PROFISSIONAIS</h3>
+
+            <input id="cargo" placeholder="Cargo" />
+            <input id="nivel" placeholder="Nível" />
+            <input id="salario" placeholder="Salário" />
+            <input id="registro" placeholder="Nº de registro" />
+            <input id="contrato" placeholder="Tipo de contrato" />
+
+            <div class="actions">
+              <button type="button" onclick="prevStep()">← Voltar</button>
+              <button type="submit" id="btnCadastrar">Cadastrar</button>
+            </div>
+          </section>
+
+          <div class="actions" id="acoesGerenciamento">
+            <button class="btn" onclick="abrirCadastrados()">
+              Cadastrados
+            </button>
+          </div>
+        </form>
+      </div>
+    </main>
+    <script>
+      function abrirCadastrados() {
+        window.location.href = "../10_CONTAS/gerenciamento.html";
+      }
+    </script>
+
+    <script type="module" src="./js/cadastro.js"></script>
+  </body>
+</html>

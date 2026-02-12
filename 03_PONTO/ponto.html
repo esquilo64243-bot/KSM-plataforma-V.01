@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registro de Ponto</title>
+    <link rel="stylesheet" href="../03_PONTO/css/ponto.css" />
+    <link
+      rel="shortcut icon"
+      href="01_LOGIN/img/favicon-ksm.png"
+      type="image/x-icon"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <h2>
+        Cetifique-se que a internet e a localização estão ativas, e se está no
+        local de trabalho.
+      </h2>
+      <p>Em caso de falhas, enviar um print para o escritorio.</p>
+
+      <label>
+        <input type="checkbox" id="chkComprovante" checked />
+        Gerar comprovante em PDF
+      </label>
+
+      <button id="btnPonto">Registrar Ponto</button>
+
+      <p id="mensagem"></p>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script type="module" src="../03_PONTO/js/ponto.js"></script>
+  </body>
+</html>
